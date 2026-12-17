@@ -1,0 +1,13 @@
+title: MGM Framework Lists
+description: Frameworks and lists from Mastering Game Mechanics
+markdown: kramdown
+collections:
+  lists:
+    output: true
+    permalink: /lists/:name/
+defaults:
+  - scope: { path: "", type: lists }
+    values: { layout: list }
+  - scope: { path: "" }
+    values: { layout: default }
+exclude: [README.md]
