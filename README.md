@@ -9,5 +9,5 @@ GitHub Pages site for the framework lists from Mastering Game Mechanics.
 
 Files whose names start with `_` are not published.
 
-## Quick reference
-`quick-reference/index.html` is the MGM quick reference: one self-contained page with every tool's cheat sheet and exercise. It is served as is (no front matter).
+## Home page
+The site's home page (`index.html`) is the MGM quick reference: one self-contained page with every tool's cheat sheet and exercise, served as is (no front matter). `quick-reference/` redirects to it.
